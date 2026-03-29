@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For page transitions and micro-interactions"
+  "clsx": "For merging class names in UI components"
+  "tailwind-merge": "For resolving Tailwind class conflicts"
+  "date-fns": "For formatting timestamps in the audit logs"
+
+images:
+  - path: "artifacts/campus-auth/public/images/auth-hero.png"
+    description: "Abstract geometric background in deep professional blue and slate, featuring subtle glowing lines and digital nodes representing secure campus authentication and technology, highly polished, premium feeling."
+    aspect_ratio: "16:9"
+  - path: "artifacts/campus-auth/public/images/logo-shield.png"
+    description: "A minimalist, modern academic shield logo in deep blue and gold, isolated on a transparent background, conveying trust and security."
+    aspect_ratio: "1:1"
+
+notes:
+  - "The frontend relies on @workspace/api-client-react for TanStack Query hooks."
+  - "A global fetch interceptor is used in App.tsx to automatically append the campus_auth_token to all /api requests."
+  - "Since biometric hardware interaction isn't possible in the browser natively without specific setup, the biometric flow simulates a WebAuthn exchange with a 1.5s delay."
